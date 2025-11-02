@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="453.0" prefWidth="707.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AboutController">
+   <children>
+      <Label layoutX="335.0" layoutY="27.0" text="About">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Label layoutX="92.0" layoutY="102.0" prefHeight="266.0" prefWidth="557.0" text="Complete POS Solution for Seamless Business ControlOur application is a comprehensive Point of Sale (POS) and business management tool engineered to be the central hub for your operations. By tightly integrating Customer Management, Item/Inventory Management, and robust Order Processing, we provide the data and efficiency you need to succeed.Customer Management: Go beyond the sale. Capture detailed customer profiles, track sales history, manage specific preferences or notes, and facilitate targeted marketing or loyalty programs directly from your POS.Item &amp; Inventory Control: Gain full visibility over your entire catalog. Features include multi-level categorization, variant support (e.g., size, color), cost and price tracking, stock level monitoring with alerts, and easy barcode integration.Advanced Order Processing: Handle sales with speed and accuracy. Support for multiple payment methods, tax calculation, discount application, split tenders, and detailed reporting on every transaction." textAlignment="JUSTIFY" wrapText="true" />
+   </children>
+</AnchorPane>

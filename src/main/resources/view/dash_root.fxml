@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="427.0" prefWidth="932.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#192a56" height="446.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="225.0" />
+      <Rectangle arcHeight="15.0" arcWidth="15.0" fill="WHITE" height="64.0" layoutX="13.0" layoutY="24.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+      <Label layoutX="47.0" layoutY="32.0" text="Thogakade">
+         <font>
+            <Font name="System Bold Italic" size="25.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="root" layoutX="225.0" prefHeight="446.0" prefWidth="707.0" style="-fx-background-color: white;" />
+      <JFXButton layoutX="9.0" layoutY="126.0" onAction="#btnDashboardOnAction" prefHeight="40.0" prefWidth="205.0" style="-fx-background-color: #718093;" text="Dashboard" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="9.0" layoutY="169.0" onAction="#btnCustomerOnAction" prefHeight="40.0" prefWidth="205.0" style="-fx-background-color: #718093;" text="Customer" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="9.0" layoutY="212.0" onAction="#btnItemOnAction" prefHeight="40.0" prefWidth="205.0" style="-fx-background-color: #718093;" text="Item" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="9.0" layoutY="255.0" onAction="#btnOrderOnAction" prefHeight="40.0" prefWidth="205.0" style="-fx-background-color: #718093;" text="Order" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="9.0" layoutY="298.0" onAction="#btnAboutOnAction" prefHeight="40.0" prefWidth="205.0" style="-fx-background-color: #718093;" text="About" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </JFXButton>
+      <Label layoutX="98.0" layoutY="67.0" text="v 1.0.0" />
+      <Label layoutX="98.0" layoutY="387.0" text="icet.lk" textFill="WHITE" />
+      <Label layoutX="75.0" layoutY="403.0" text="icet@email.com" textFill="WHITE" />
+   </children>
+</AnchorPane>
